@@ -65,7 +65,7 @@ export const upgrades: Upgrade[] = [
 		model: '25',
 		period: 'Nov 2025 – Present',
 		role: 'Forward Deployed Solutions AI Engineer',
-		org: 'Ample IT Services · Client: Cisco',
+		org: 'Cisco (Contract)',
 		location: 'Milpitas, CA',
 		form: forms.ultra,
 		codename: 'Agentic SDLC automation',
