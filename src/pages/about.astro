@@ -5,15 +5,15 @@ import { profile } from '../data/resume';
 
 <Layout
 	title="About Me"
-	description="Srikar Madarapu — AI Engineer in Sunnyvale, California. Photographer and road-trip enthusiast off the clock."
+	description={`Srikar Madarapu — Full Stack AI Engineer in ${profile.location}. Photographer and road-trip enthusiast off the clock.`}
 	pubDate={new Date('November 16 2026')}
 	heroImage="/srikar2.jpg"
 >
 	<p>
-		Hi, I’m Srikar. I live in Sunnyvale and I build agents. At {profile.currentOrg} I work on agents that figure out why
-		CI broke and help network engineers ship faster. Before that I built an agentic procurement platform from scratch at
-		Right Pro, trained CLIP from scratch at DePaul’s MedIX Lab, and ran a small visual data startup in Bangalore. I started
-		out in computer vision — depth estimation, SLAM, tracking — and most of what I know about making models reliable
+		Hi, I’m Srikar. I live in San Jose and I build agents. At {profile.currentOrg} (contract) I ship full-stack AI apps that
+		figure out why CI broke and help network engineers ship faster. Before that I built an agentic procurement platform from
+		scratch at Right Pro, trained CLIP from scratch at DePaul’s MedIX Lab, and ran a small visual data startup in Bangalore.
+		I started out in computer vision — depth estimation, SLAM, tracking — and most of what I know about making models reliable
 		came from there.
 	</p>
 

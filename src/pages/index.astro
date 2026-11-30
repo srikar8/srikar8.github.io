@@ -10,7 +10,6 @@ import { getCollection } from 'astro:content';
 import {
 	profile,
 	metrics,
-	upgrades,
 	androids,
 	modules,
 	education,
@@ -24,11 +23,11 @@ const posts = (await getCollection('blog'))
 
 const diagnostics = [
 	['UNIT', profile.name],
-	['CLASS', 'AI Engineer · Agentic · CV · Multimodal'],
-	['CURRENT', `FDSE, Applied AI @ ${profile.currentOrg}`],
+	['CLASS', 'Full Stack AI · Agentic · CV · Multimodal'],
+	['CURRENT', `FDSE AI @ ${profile.currentOrg}`],
 	['RUNTIME', `${profile.years} years in production AI`],
 	['EFFICIENCY', '−85% manual ops · −50% test time'],
-	['COST / LATENCY', '−60% / −40%'],
+	['TOKENS / LATENCY', '−60% / −70%'],
 	['GUARDRAILS', 'ON · HUMAN-IN-THE-LOOP: ON'],
 ];
 ---
@@ -51,9 +50,9 @@ const diagnostics = [
 					<p class="tagline mono t-theme">Dr. Gero built androids. I build agents.</p>
 					<h1 class="display">I make LLMs do <span class="hl">real work</span> in production.</h1>
 					<p class="lede">
-						Hi, I'm <strong>Srikar</strong>. Right now I build agents that investigate CI failures and automate the
-						SDLC for Cisco's NX-OS teams. Before that: an agentic procurement platform, CLIP trained from scratch, and a
-						lot of computer vision. {profile.years} years of shipping AI that people actually use.
+						Hi, I'm <strong>Srikar</strong>. Right now I ship full-stack AI apps for Cisco's NX-OS teams — CI
+						troubleshooting agents, Webex bots, and RAG that people actually use. Before that: an agentic procurement
+						platform, CLIP trained from scratch, and a lot of computer vision. {profile.years} years of production AI.
 					</p>
 					<div class="cta">
 						<a class="btn btn-primary" href={`mailto:${profile.email}`}>
